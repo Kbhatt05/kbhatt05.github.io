@@ -58,9 +58,8 @@ nav .l a:hover{text-decoration:underline}
 <div class="t">
 <p class="k">Biomedical Engineering, University of British Columbia</p>
 <h1>Kabir Bhatti</h1>
-<p class="lead">Biomedical engineering student focused on instrumentation: embedded firmware, biosignal conditioning and medical device design.</p>
-<div class="btns"><a class="btn p" href="#scopesys">View ScopeSys work</a></div>
-<div class="facts"><span><b>BASc</b> expected May 2028</span><span><b>Vancouver</b>, BC</span></div>
+<p class="lead">Biomedical engineering student focused on instrumentation: embedded firmware, optics, biosignal conditioning and medical device design.</p>
+<div class="facts"><span><b>BASc</b> expected May 2028</span><span><b>Vancouver</b>, BC</span><span><a href="https://www.linkedin.com/in/kabir-bhatti05/"><b>LinkedIn</b></a></span><span><a href="mailto:kabirbhatti2006@gmail.com">kabirbhatti2006@gmail.com</a></span></div>
 </div>
 <div class="ph"><img src="headshot.jpg" alt="Portrait of Kabir Bhatti"><span class="tag">Assay Development Co-op, ScopeSys</span></div>
 </div></header>
@@ -68,64 +67,70 @@ nav .l a:hover{text-decoration:underline}
 <style>
 #scopesys{background:var(--ink);color:var(--bg)}
 #scopesys .k{color:color-mix(in srgb,var(--bg) 65%,var(--ink))}
-.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:end;margin-bottom:56px}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:end;margin-bottom:48px}
+.role{font-size:clamp(20px,2.4vw,26px);font-weight:600;margin:0 0 4px}
+.when{font-size:16px;margin:0 0 22px;opacity:.7}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-bottom:10px}
+.top img{width:100%;aspect-ratio:3/2;object-fit:cover}
 .intro p{margin:0;font-size:18px}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid currentColor;border-bottom:1px solid currentColor;margin-bottom:64px}
 .stats div{padding:26px 20px 26px 0}
 .stats div+div{padding-left:20px;border-left:1px solid currentColor}
-.stats strong{display:block;font-size:clamp(34px,5vw,56px);font-weight:500;line-height:1}
+.stats b{display:block;font-size:15px;font-weight:600;margin-bottom:10px}
+.stats strong{display:block;font-size:clamp(34px,5vw,56px);font-weight:500;line-height:1;margin-bottom:10px}
 .stats strong.y{color:var(--y)}
 .stats span{font-size:15px}
 .feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-bottom:72px}
 .feat h3{font-size:clamp(24px,3vw,32px);line-height:1.15;margin-bottom:14px}
 .feat p{margin:0 0 14px}
+#scopesys .feat h3{color:var(--y)}
 .steps{list-style:none;margin:0;padding:0;counter-reset:s}
 .steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid color-mix(in srgb,var(--bg) 30%,transparent)}
-.steps li::before{counter-increment:s;content:counter(s);width:36px;height:36px;border:1.5px solid currentColor;display:grid;place-items:center;font-weight:600}
-.steps li:last-child::before{background:var(--y);color:#111;border-color:var(--y)}
+.steps li::before{counter-increment:s;content:counter(s,upper-alpha);width:36px;height:36px;border:1.5px solid currentColor;display:grid;place-items:center;font-weight:600}
 .steps b{display:block}
 .pics{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:8px}
 .pics img{width:100%;aspect-ratio:3/2;object-fit:cover}
 .cap{font-size:14px;opacity:.75;margin-top:8px}
-@media(max-width:820px){.intro,.feat{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.stats div+div{padding-left:0;border-left:0;border-top:1px solid currentColor}}
+@media(max-width:820px){.intro,.feat,.top{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.stats div+div{padding-left:0;border-left:0;border-top:1px solid currentColor}}
 </style>
 <section id="scopesys"><div class="w">
-<div class="intro">
-<div><p class="k">Assay Development and Instrumentation Engineering Co-op · Sep 2026 to present</p><h2>Firmware and hardware for a single-molecule imaging instrument</h2></div>
-<p>ScopeSys develops single-molecule imaging instruments that characterize the composition and behaviour of molecules, nanoparticles and live cells in real time. My work spans the microfluidic subsystem and its embedded C firmware: pump control, pressure regulation, laboratory automation and fabrication of fragile glass components.</p>
+<p class="role">ScopeSys Inc. · Assay Development and Instrumentation Engineering Co-op</p>
+<p class="when">Sep 2026 to present · Vancouver, BC</p>
+<div class="top">
+<img src="scopesys-device.jpg" alt="ScopeSys imaging hardware">
+<img src="optics.jpg" alt="Laser optics">
 </div>
-
-<div class="stats">
-<div><strong class="y">2.5 psi</strong><span>pressure setpoint regulated without overshoot or undershoot following PID loop tuning</span></div>
-<div><strong>~30%</strong><span>reduction in breakage of 22 mm glass devices using a submerged drilling fixture</span></div>
-<div><strong>2 h</strong><span>surface passivation protocol automated for unattended operation</span></div>
+<p class="cap" style="margin-bottom:44px">Images: ScopeSys</p>
+<div class="intro">
+<h2>Embedded firmware, instrument hardware and laser optics for single-molecule imaging</h2>
+<p>ScopeSys develops imaging technologies for nanomedicine characterization. My work involves developing embedded C firmware for microfluidic pump and pressure control, configuring optical systems for single-particle fluorescence imaging, designing fixtures for robotic arm automation, and conducting wet-lab experiments to support assay development and instrument validation.</p>
+</div>
+<div style="border-top:1px solid currentColor;padding-top:28px;margin:8px 0 44px">
+<h3 style="font-size:clamp(26px,3.2vw,34px)">Key projects:</h3>
+<p style="margin:8px 0 0;opacity:.75">Selected projects I led or contributed to during my co-op.</p>
 </div>
 
 <div class="feat">
 <div>
-<p class="k">Vacuum pump recovery</p>
-<h3>Fault diagnosis and restoration of a microfluidic vacuum pump</h3>
-<p>The vacuum pump in a microfluidic instrument used to deliver nanoparticle samples was non-functional. The fault was isolated through a systematic, subsystem-by-subsystem investigation spanning the pneumatic hardware and the control firmware.</p>
-<p>Following restoration, the pump control firmware was extended to automate excess-sample discharge through valve switching and to perform automatic pump homing on system reset, restoring full stroke capacity at every start-up.</p>
+<h3>1. Fault diagnosis and restoration of a microfluidic vacuum pump</h3>
+<p>Restored a non-functional vacuum system by testing pneumatic components and tracing the failure to a valve control error in the C firmware. Corrected the control logic using the pump manufacturer's datasheet and extended the firmware to automate sample discharge between experiments and pump homing on reset, eliminating manual intervention.</p>
 </div>
 <ol class="steps">
-<li><div><b>Pneumatic verification</b>Leak-tested tubing and fittings to eliminate hardware faults prior to firmware analysis.</div></li>
-<li><div><b>Firmware fault isolation</b>Traced the valve control logic in C and identified a valve-state error between commanded and actual states.</div></li>
-<li><div><b>Correction and validation</b>Revised the valve control logic and validated correct pump operation across full cycles.</div></li>
-<li><div><b>Firmware enhancements</b>Implemented automated sample discharge and pump homing on reset.</div></li>
+<li><div><b>Pump isolation</b>Bypassed the pneumatic tubing network and connected directly to the pump to verify pressure generation.</div></li>
+<li><div><b>Firmware fault diagnosis</b>Identified an error in the C firmware that prevented the valve from being set to the correct position.</div></li>
+<li><div><b>Correction and validation</b>Corrected the valve control logic using the manufacturer's datasheet and validated system operation through testing.</div></li>
+<li><div><b>Firmware enhancements</b>Implemented automated sample discharge between experiments and pump homing on system reset.</div></li>
 </ol>
 </div>
 
 <div class="feat">
 <div>
-<p class="k">PID pressure control</p>
-<h3>PID tuning of the pressure-control loop</h3>
+<h3>2. PID tuning of the pressure-control loop</h3>
 <p>The closed-loop pressure controller exhibited overshoot and undershoot during rapid pressurization cycles. Tuning the PID gains in the embedded C firmware eliminated both, providing consistent regulation at the 2.5 psi setpoint.</p>
 <p>This work forms part of an ongoing project to improve the device&rsquo;s pressurization system through combined mechanical testing and firmware development.</p>
 </div>
 <div>
-<p class="k">Drilling fixture</p>
-<h3>Submerged drilling fixture for fragile glass devices</h3>
+<h3>3. Submerged drilling fixture for fragile glass devices</h3>
 <p>Inlet holes in 22 mm glass devices are drilled on a servo drill press, a process prone to cracking. I co-designed a fixture that holds each device submerged during drilling, producing cleaner holes and reducing breakage by approximately 30%.</p>
 <p>I also designed and validated 3D-printed SolidWorks fixtures for the laboratory robotic arm and optimized its motion sequencing, enabling fully unattended execution of a 2-hour surface passivation protocol.</p>
 </div>
@@ -133,15 +138,12 @@ nav .l a:hover{text-decoration:underline}
 
 <div class="feat" style="margin-bottom:0">
 <div>
-<p class="k">Optics and data</p>
-<h3>Optical instrumentation and data analysis</h3>
-<p>Configured optical setups for single-molecule imaging, including laser, lens and mirror alignment and optical filter selection. Characterized laser power, beam profiles and timing signals using power meters, oscilloscopes and function generators, and quantified particle size, velocity and fluorescence through Python-based analysis.</p>
+<h3>4. Experimental setup for single-particle fluorescence imaging</h3>
+<p>I set up and run single-particle fluorescence imaging experiments: aligning lasers, lenses and mirrors, and selecting optical filters for each measurement.</p>
 </div>
 <div>
-<div class="pics">
-<div><img src="scopesys-device.jpg" alt="ScopeSys instrument with a sample holder"><p class="cap">The ScopeSys instrument</p></div>
-<div><img src="optics.jpg" alt="Laser optics bench with lenses and mirrors"><p class="cap">Optical setup for single-particle imaging</p></div>
-</div>
+<h3>5. Laser characterization and data analysis</h3>
+<p>I verify laser power, beam profiles and trigger timing with power meters, oscilloscopes and function generators, then quantify particle size, velocity and fluorescence intensity in Python.</p>
 </div>
 </div>
 </div></section>
@@ -150,9 +152,7 @@ nav .l a:hover{text-decoration:underline}
 #emg .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,64px);margin-bottom:48px}
 .chain{display:flex;flex-wrap:wrap;gap:0;margin:22px 0 0;border:1.5px solid var(--line)}
 .chain div{flex:1 1 140px;padding:14px 16px;border-right:1.5px solid var(--line);margin-right:-1.5px}
-.chain div:last-child{background:var(--y);color:#111}
 .chain b{display:block;font-size:15px}.chain span{font-size:14px;color:var(--mute)}
-.chain div:last-child span{color:#333}
 .fig{background:var(--plane);padding:clamp(12px,2vw,20px)}
 .fig img{width:100%;background:#fff}
 .sims{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
@@ -160,27 +160,28 @@ nav .l a:hover{text-decoration:underline}
 @media(max-width:820px){#emg .grid,.sims{grid-template-columns:1fr}}
 </style>
 <section id="emg"><div class="w">
+<p class="role">UBC Biomedical Engineering Design Team · Electrical Engineer</p>
+<p class="when">Sep 2026 to present · Vancouver, BC</p>
 <div class="grid">
 <div>
-<p class="k">Electrical Engineer, UBC Biomedical Engineering Design Team · Sep 2026 to present</p>
 <h2>EMG signal-conditioning circuit for a rehabilitation wearable</h2>
 </div>
 <div>
 <p style="margin-top:0">The team is developing a wearable device that detects quadriceps activation to assist movement following ACL injury. I designed the analog front end that conditions millivolt-level surface EMG into a microcontroller-readable envelope. The design was simulated in LTspice and validated on a breadboard prototype against simulation, and PCB layout is in progress in KiCad.</p>
 <p>The second iteration operates from a single 3.3 V supply referenced to a 1.65 V virtual ground and replaces the original half-wave rectifier with a full-wave design. I am also researching component selection and user-safety requirements for a neuromuscular electrical stimulation (NMES) circuit using Russian current waveforms.</p>
 <div class="chain">
-<div><b>Amplify</b><span>1,000× nominal</span></div>
-<div><b>Filter</b><span>20–450 Hz band-pass</span></div>
-<div><b>Rectify</b><span>Full-wave</span></div>
-<div><b>Envelope</b><span>To the MCU</span></div>
+<div><b>Stage 1: Amplify</b><span>1,000× nominal</span></div>
+<div><b>Stage 2: Filter</b><span>20–450 Hz band-pass</span></div>
+<div><b>Stage 3: Rectify</b><span>Full-wave</span></div>
+<div><b>Stage 4: Envelope</b><span>Output to the MCU</span></div>
 </div>
 </div>
 </div>
 <div class="fig"><img src="emg-schematic.jpg" alt="LTspice schematic: INA333 instrumentation amplifier, high-pass filter, 10x non-inverting amplifier, low-pass filter, full-wave rectifier and envelope detector"></div>
-<p class="cap">LTspice schematic: INA333 instrumentation amp, then high-pass filter, 10× gain stage, low-pass filter, full-wave rectifier, summing amplifier and RC envelope detector.</p>
+<p class="cap">Circuit schematic (LTspice): INA333 instrumentation amp, then high-pass filter, 10× gain stage, low-pass filter, full-wave rectifier, summing amplifier and RC envelope detector.</p>
 <div class="sims" style="margin-top:28px">
-<div><div class="fig"><img src="emg-sim-10k.jpg" alt="LTspice transient plot of rectified EMG signal and envelope output, 10 kilo-ohm variant"></div><p class="cap">Transient simulation, 10 kΩ variant: rectified signal referenced to the 1.65 V baseline, with the corresponding envelope output.</p></div>
-<div><div class="fig"><img src="emg-sim-100k.jpg" alt="LTspice transient plot of rectified EMG signal and envelope output, 100 kilo-ohm variant"></div><p class="cap">Transient simulation, 100 kΩ variant: higher envelope amplitude with a longer decay, illustrating the amplitude–response trade-off under evaluation.</p></div>
+<div><div class="fig"><img src="emg-sim-10k.jpg" alt="LTspice transient plot of rectified EMG signal and envelope output, 10 kilo-ohm variant"></div><p class="cap">Transient simulation, 10 kΩ variant: rectified signal referenced to the 1.65 V baseline, with the corresponding envelope output (LTspice simulation).</p></div>
+<div><div class="fig"><img src="emg-sim-100k.jpg" alt="LTspice transient plot of rectified EMG signal and envelope output, 100 kilo-ohm variant"></div><p class="cap">Transient simulation, 100 kΩ variant: higher envelope amplitude with a longer decay, illustrating the amplitude–response trade-off under evaluation (LTspice simulation).</p></div>
 </div>
 </div></section>
 
