@@ -205,11 +205,14 @@ nav .l a:hover{text-decoration:underline}
 <section id="projects"><div class="w">
 <h2>Projects</h2>
 <div class="cards">
-<article class="card"><img src="speedo-dash.jpg" alt="Laptop showing a live spin bike speedometer dashboard reading 13.9 km/h"><div class="b"><p class="k">Personal project</p><h3>Spin bike speedometer</h3><ul>
-<li>Hall effect sensor triggered by a flywheel-mounted magnet, interfaced to an ESP32</li>
-<li>C++ firmware computing real-time speed, RPM and cumulative distance</li>
-<li>Interrupt-based software debouncing to reject false triggers, with timeout logic to suppress speed spikes and reset readings at standstill</li>
-<li>Self-refreshing HTML dashboard for live display</li></ul></div></article>
+<article class="card"><img src="pid-sim.png" alt="Simulated PID response: tilt angle recovers from a 5 degree lean to upright in about 0.5 seconds, with the wheel speed staying well under the motor's top speed" style="object-fit:contain;padding:8px"><div class="b" style="flex:1"><p class="k">Dec 2026 to present · in progress</p><h3>Self-balancing robot</h3><ul>
+<li>Two-wheeled robot on an ESP32, with modular C++ firmware (PlatformIO) for sensing, tilt estimation and motor control</li>
+<li>Register-level I2C driver for the MPU6050 IMU written from the datasheet: device check, range and filter configuration, and burst reads converted to physical units</li>
+<li>Complementary filter fusing accelerometer and gyroscope data, with microsecond-timed integration, for a drift-free tilt estimate</li>
+<li>PWM motor control through an L298N with duty-cycle limiting to protect the motors</li>
+<li>Inverted-pendulum model in Python simulating PID control under motor acceleration and speed limits to choose starting gains</li>
+<li>Multi-tier chassis designed in SolidWorks and 3D-printed</li></ul>
+<p style="margin:14px 0 0;font-size:15px"><a href="https://github.com/kbhatt05/Self-Balancing-Robot">View the code on GitHub</a></p></div></article>
 <article class="card"><img src="plate-fea.jpg" alt="SolidWorks von Mises stress plot of a femur fixation plate"><div class="b"><p class="k">BMEG 230 · team of five</p><h3>Distal femur fixation plate</h3><ul>
 <li>Designed for an 88-year-old patient with a distal femur fracture, osteoporotic bone and an existing knee arthroplasty, targeting early full weight-bearing</li>
 <li>140 mm titanium alloy plate with variable-angle locking holes to avoid the prosthesis</li>
@@ -249,7 +252,7 @@ nav .l a:hover{text-decoration:underline}
 <li>Managed field equipment issue reports to support tracking and resolution of outstanding tasks</li></ul></div></div>
 </div>
 <div class="skills">
-<span>Embedded C</span><span>PID control</span><span>C++ / ESP32</span><span>Python · NumPy</span><span>LTspice</span><span>KiCad</span><span>SolidWorks · FEA</span><span>3D printing</span><span>Optics alignment</span><span>Oscilloscopes · function generators</span><span>GIS</span><span>FMEA · DHF</span>
+<span>Embedded C</span><span>PID control</span><span>C++ / ESP32</span><span>I2C drivers</span><span>Sensor fusion</span><span>PlatformIO · Git</span><span>Python · NumPy</span><span>LTspice</span><span>KiCad</span><span>SolidWorks · FEA</span><span>3D printing</span><span>Optics alignment</span><span>Oscilloscopes · function generators</span><span>GIS</span><span>FMEA · DHF</span>
 </div>
 </div></section>
 
